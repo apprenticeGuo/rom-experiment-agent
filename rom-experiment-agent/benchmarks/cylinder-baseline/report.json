@@ -1,0 +1,850 @@
+{
+  "method": "POD+RBFKRR",
+  "method_source": "POD projection with parameter standardization and RBF kernel ridge regression",
+  "selected_trial_id": "trial-005",
+  "selected_config": {
+    "rank": 16,
+    "alpha": 0.001,
+    "gamma": 10.0
+  },
+  "validation_relative_l2": 0.02688080276184758,
+  "test_relative_l2": 0.049438055532592985,
+  "test_rmse": 0.051818829726004476,
+  "final_fit_samples": 90,
+  "test_samples": 8,
+  "refit_and_test_seconds": 0.03689289999601897,
+  "per_parameter_test": [
+    {
+      "parameter": 0.000255,
+      "relative_l2": 0.03297023581429268,
+      "rmse": 0.034419163423263156
+    },
+    {
+      "parameter": 0.000505,
+      "relative_l2": 0.007312818048552546,
+      "rmse": 0.007636017647660907
+    },
+    {
+      "parameter": 0.000755,
+      "relative_l2": 0.007413569487257449,
+      "rmse": 0.007765755682808747
+    },
+    {
+      "parameter": 0.000925,
+      "relative_l2": 0.023069759432757027,
+      "rmse": 0.024175053415723683
+    },
+    {
+      "parameter": 0.000945,
+      "relative_l2": 0.0382095277055269,
+      "rmse": 0.040048146583121044
+    },
+    {
+      "parameter": 0.000965,
+      "relative_l2": 0.06272596632392005,
+      "rmse": 0.06576112245753801
+    },
+    {
+      "parameter": 0.000985,
+      "relative_l2": 0.09500088443032671,
+      "rmse": 0.0996274769864927
+    },
+    {
+      "parameter": 0.001005,
+      "relative_l2": 0.1288016830181105,
+      "rmse": 0.1351179016114275
+    }
+  ],
+  "session": {
+    "dataset_sha256": "5a7b0008cd93008b3c75eca09577ba49e5e12a899c4e1e0d0fcc44df9addad0e",
+    "budget": 6,
+    "seed": 42,
+    "split": "sorted_parameters_every_fifth_validation_v1",
+    "method": "POD+RBFKRR",
+    "numpy_version": "2.2.6",
+    "sklearn_version": "1.6.1"
+  },
+  "dataset": {
+    "kind": "cylinder_vtu",
+    "name": "Cylinder fixed-time u-velocity snapshots",
+    "synthetic": false,
+    "schema_version": 1,
+    "source_directory": "<provided-cylinder-directory>",
+    "read_schema": {
+      "format": "VTU",
+      "filename": "circle-2d-drag_150.vtu",
+      "point_data": "Velocity",
+      "component": 0,
+      "field_layout": "sample, spatial_node",
+      "parameter_scale": 0.0001,
+      "time_snapshots_per_parameter": 1,
+      "dtype": "float64"
+    },
+    "points": 3802,
+    "cells": 7317,
+    "files": [
+      {
+        "split": "train",
+        "parameter": 2e-05,
+        "path": "flow0.2e-4/circle-2d-drag_150.vtu",
+        "sha256": "a8713004bf22dfaf922b6a6e8929d10169b73edb2f9455602c1544364c036fc2",
+        "bytes": 294802
+      },
+      {
+        "split": "train",
+        "parameter": 3e-05,
+        "path": "flow0.3e-4/circle-2d-drag_150.vtu",
+        "sha256": "2289b002a7872affa674eb27fc102e1aa53f61726668b594f8a4929e3d698a50",
+        "bytes": 294697
+      },
+      {
+        "split": "train",
+        "parameter": 4e-05,
+        "path": "flow0.4e-4/circle-2d-drag_150.vtu",
+        "sha256": "ffb03946329708b79d0e2ecde11f689e3808f399a39ee0f4e815416cb83ae1e7",
+        "bytes": 294740
+      },
+      {
+        "split": "train",
+        "parameter": 5e-05,
+        "path": "flow0.5e-4/circle-2d-drag_150.vtu",
+        "sha256": "6f3ddb43b15d91a97ba51f886c768c179c140bb9ac2386db9c4a2f0893d5e9d6",
+        "bytes": 294753
+      },
+      {
+        "split": "train",
+        "parameter": 6e-05,
+        "path": "flow0.6e-4/circle-2d-drag_150.vtu",
+        "sha256": "2c129f83cd5229c4884bc8d6b79e601de93892f171486bd39b70b723f04a2f2f",
+        "bytes": 294750
+      },
+      {
+        "split": "train",
+        "parameter": 7e-05,
+        "path": "flow0.7e-4/circle-2d-drag_150.vtu",
+        "sha256": "c567083b78e8efad729986473d6e6670dc040a146b9a2ed84e27604f870c37fb",
+        "bytes": 294758
+      },
+      {
+        "split": "train",
+        "parameter": 8e-05,
+        "path": "flow0.8e-4/circle-2d-drag_150.vtu",
+        "sha256": "48cf1334cf454af3308566bbc366652761fd83ef92e0c32b52a9b33f18632020",
+        "bytes": 294772
+      },
+      {
+        "split": "train",
+        "parameter": 9e-05,
+        "path": "flow0.9e-4/circle-2d-drag_150.vtu",
+        "sha256": "768e4c22b5a88aab786be698ec56bf1c44c23f29501681cabb0ca78c8db1a697",
+        "bytes": 294741
+      },
+      {
+        "split": "train",
+        "parameter": 0.0001,
+        "path": "flow1.0e-4/circle-2d-drag_150.vtu",
+        "sha256": "246228bad87e9f6b4d3f8ac5367a785b0c2ba5bf24c032ece6249f9359a16667",
+        "bytes": 294767
+      },
+      {
+        "split": "train",
+        "parameter": 0.00011000000000000002,
+        "path": "flow1.1e-4/circle-2d-drag_150.vtu",
+        "sha256": "3a553f536d867f4e1cd4cdf0e672870249b03333d62ff393551720ddc221267a",
+        "bytes": 294778
+      },
+      {
+        "split": "train",
+        "parameter": 0.00012,
+        "path": "flow1.2e-4/circle-2d-drag_150.vtu",
+        "sha256": "f9ec456fe9d2b7ffb907341d2333dd51b4800178fe9fc0b118e30322b47db94f",
+        "bytes": 294837
+      },
+      {
+        "split": "train",
+        "parameter": 0.00013000000000000002,
+        "path": "flow1.3e-4/circle-2d-drag_150.vtu",
+        "sha256": "22a54578c60154252ee5ff59dfa8bbd9b941ea6767110234f60832c1215a0b05",
+        "bytes": 294837
+      },
+      {
+        "split": "train",
+        "parameter": 0.00014,
+        "path": "flow1.4e-4/circle-2d-drag_150.vtu",
+        "sha256": "a45ff873cb3b6576b63ff1897e496849f33d017bc94881c47a975d9e47c7a26e",
+        "bytes": 294802
+      },
+      {
+        "split": "train",
+        "parameter": 0.00015000000000000001,
+        "path": "flow1.5e-4/circle-2d-drag_150.vtu",
+        "sha256": "06f7fd62d7c9c2d7ee103146a7a04388fd58a1f8378820dab59d3eaf3ff50745",
+        "bytes": 294816
+      },
+      {
+        "split": "train",
+        "parameter": 0.00016,
+        "path": "flow1.6e-4/circle-2d-drag_150.vtu",
+        "sha256": "1ded957428408407c61717761997294ed36a8bd87cb034da9ca28577031baff8",
+        "bytes": 294817
+      },
+      {
+        "split": "train",
+        "parameter": 0.00017,
+        "path": "flow1.7e-4/circle-2d-drag_150.vtu",
+        "sha256": "b6a26929ac7293c9864890d74d77505af79f5f86935202f16620fc3bd7d45b13",
+        "bytes": 294769
+      },
+      {
+        "split": "train",
+        "parameter": 0.00018,
+        "path": "flow1.8e-4/circle-2d-drag_150.vtu",
+        "sha256": "aa60481b635324205336b33fef5835a49253703335eeeb8bc70b3d1bc3ade064",
+        "bytes": 294846
+      },
+      {
+        "split": "train",
+        "parameter": 0.00019,
+        "path": "flow1.9e-4/circle-2d-drag_150.vtu",
+        "sha256": "7f03150dfd09d04e5b387e47b925e9792f979454c06672d83c0d8d583aad3968",
+        "bytes": 294839
+      },
+      {
+        "split": "train",
+        "parameter": 0.0002,
+        "path": "flow2.0e-4/circle-2d-drag_150.vtu",
+        "sha256": "54e6576160cdc6d73176d5236fc117cd03ae164971ae7c3e8c7ddfddb34f0f87",
+        "bytes": 294858
+      },
+      {
+        "split": "train",
+        "parameter": 0.00021,
+        "path": "flow2.1e-4/circle-2d-drag_150.vtu",
+        "sha256": "2f3b86e3891a58fe8ef36760c08aef1549926be2886c6fa536903ef60f6570ab",
+        "bytes": 294887
+      },
+      {
+        "split": "train",
+        "parameter": 0.00022000000000000003,
+        "path": "flow2.2e-4/circle-2d-drag_150.vtu",
+        "sha256": "d3c314af6b78fa55b768dcca908d361041d65f4eeea747fa63be6e4ba930c68a",
+        "bytes": 294857
+      },
+      {
+        "split": "train",
+        "parameter": 0.00022999999999999998,
+        "path": "flow2.3e-4/circle-2d-drag_150.vtu",
+        "sha256": "a2bce7584d38ab95e0b70c644ce643aeeda93387295e19ba89f01b4a2657bebf",
+        "bytes": 294834
+      },
+      {
+        "split": "train",
+        "parameter": 0.00024,
+        "path": "flow2.4e-4/circle-2d-drag_150.vtu",
+        "sha256": "e46b0e21d06a534ee3ece4ae80d6c755dc79fd66ff45721f57a7f616ba19aa85",
+        "bytes": 294833
+      },
+      {
+        "split": "train",
+        "parameter": 0.00025,
+        "path": "flow2.5e-4/circle-2d-drag_150.vtu",
+        "sha256": "2af5895fc331ef3fecd5889791375520396a7f121ff0276d47ba1d68baa7f1ca",
+        "bytes": 294781
+      },
+      {
+        "split": "train",
+        "parameter": 0.00026000000000000003,
+        "path": "flow2.6e-4/circle-2d-drag_150.vtu",
+        "sha256": "9f668b80454ce3825482d0c3d248911a1d0d2906c3c63536a5ed3e23bc1fb4d4",
+        "bytes": 294836
+      },
+      {
+        "split": "train",
+        "parameter": 0.00027000000000000006,
+        "path": "flow2.7e-4/circle-2d-drag_150.vtu",
+        "sha256": "ca2a2ef5c4afa4051b3bacaaddcb5e48dbc1682ba00c25b670695fb0e0401578",
+        "bytes": 294790
+      },
+      {
+        "split": "train",
+        "parameter": 0.00028,
+        "path": "flow2.8e-4/circle-2d-drag_150.vtu",
+        "sha256": "35d4427f52e99f9c2f9acb218f2a4c0087c9e03790496f7014a779537827fc41",
+        "bytes": 294808
+      },
+      {
+        "split": "train",
+        "parameter": 0.00029,
+        "path": "flow2.9e-4/circle-2d-drag_150.vtu",
+        "sha256": "1352cd549af8f1bf1d7b68f4ff2f9a7cca44ea8ca15219d8218ef0be1289f610",
+        "bytes": 294857
+      },
+      {
+        "split": "train",
+        "parameter": 0.00030000000000000003,
+        "path": "flow3.0e-4/circle-2d-drag_150.vtu",
+        "sha256": "fc730a3f6341f1103c0ef9bd71c2d5e3dd8078eaa1118884f370a91fa145875f",
+        "bytes": 294879
+      },
+      {
+        "split": "train",
+        "parameter": 0.00031,
+        "path": "flow3.1e-4/circle-2d-drag_150.vtu",
+        "sha256": "52b76dadda76a9655ee24f8e8f3ba6396a10b7f469c731abdddee792b235e7c2",
+        "bytes": 294904
+      },
+      {
+        "split": "train",
+        "parameter": 0.00032,
+        "path": "flow3.2e-4/circle-2d-drag_150.vtu",
+        "sha256": "7082bc8588bde2001e1f22aac7c06227791d146957df3dedd59595273de650e6",
+        "bytes": 294838
+      },
+      {
+        "split": "train",
+        "parameter": 0.00033,
+        "path": "flow3.3e-4/circle-2d-drag_150.vtu",
+        "sha256": "ef8e8fc93e62303bff4ae8216a11c36b2b6c173665d3849891d546ce92b489ac",
+        "bytes": 294838
+      },
+      {
+        "split": "train",
+        "parameter": 0.00034,
+        "path": "flow3.4e-4/circle-2d-drag_150.vtu",
+        "sha256": "1c2e420ac984c135ada176de86c277c232ab0bfdc764fe9c3bd8bfe1329f9492",
+        "bytes": 294854
+      },
+      {
+        "split": "train",
+        "parameter": 0.00035,
+        "path": "flow3.5e-4/circle-2d-drag_150.vtu",
+        "sha256": "be1b97666ad8d26e2d384e10abd2a5287265941c28de51cd150d54b378893ab6",
+        "bytes": 294851
+      },
+      {
+        "split": "train",
+        "parameter": 0.00036,
+        "path": "flow3.6e-4/circle-2d-drag_150.vtu",
+        "sha256": "cca1f6d6a88a0302fa7f1e79747cea4386ba62e4753300fc51656d56903a8ae4",
+        "bytes": 294806
+      },
+      {
+        "split": "train",
+        "parameter": 0.00037000000000000005,
+        "path": "flow3.7e-4/circle-2d-drag_150.vtu",
+        "sha256": "9830959ed48cf59dacda7d3293da23035ad0b6090d0b8d44a3e1b151e05bb724",
+        "bytes": 294851
+      },
+      {
+        "split": "train",
+        "parameter": 0.00038,
+        "path": "flow3.8e-4/circle-2d-drag_150.vtu",
+        "sha256": "0dbee14f4c2218e6e8d7efa662c64aaad1d0859d364d6d05238f5a367ea68f8a",
+        "bytes": 294862
+      },
+      {
+        "split": "train",
+        "parameter": 0.00039,
+        "path": "flow3.9e-4/circle-2d-drag_150.vtu",
+        "sha256": "f99362787d041db15ea6bca1f4bfdae98c6fcb893f929d53754fc9648943e980",
+        "bytes": 294806
+      },
+      {
+        "split": "train",
+        "parameter": 0.0004,
+        "path": "flow4.0e-4/circle-2d-drag_150.vtu",
+        "sha256": "05a569dcbd6576e763d6d5aa68aced6b2e5d83ce958ab8fb8e8fe41120c3f766",
+        "bytes": 294810
+      },
+      {
+        "split": "train",
+        "parameter": 0.00041,
+        "path": "flow4.1e-4/circle-2d-drag_150.vtu",
+        "sha256": "faf639fed86257578eb572119975d24b0610a623e7dc857f0179766d4ccc8b16",
+        "bytes": 294854
+      },
+      {
+        "split": "train",
+        "parameter": 0.00042,
+        "path": "flow4.2e-4/circle-2d-drag_150.vtu",
+        "sha256": "db9c444d0e59997b351de621ab9bfe7ec31f01d6a39adc44eba61fa11497a80f",
+        "bytes": 294878
+      },
+      {
+        "split": "train",
+        "parameter": 0.00043,
+        "path": "flow4.3e-4/circle-2d-drag_150.vtu",
+        "sha256": "82fc11f7de07b4c14705f867f4c5f43cee8035eed77063b2316fc9e52f6a77ad",
+        "bytes": 294835
+      },
+      {
+        "split": "train",
+        "parameter": 0.00044000000000000007,
+        "path": "flow4.4e-4/circle-2d-drag_150.vtu",
+        "sha256": "3aa5fb85dbcb79c52bdcec2aaeb9a57f90d81b0c262eec06f981cec39846598d",
+        "bytes": 294772
+      },
+      {
+        "split": "train",
+        "parameter": 0.00045000000000000004,
+        "path": "flow4.5e-4/circle-2d-drag_150.vtu",
+        "sha256": "a0c86131e117709ea6d7a4e5d7efba94e167be2cb584390bc916b403a7b88896",
+        "bytes": 294831
+      },
+      {
+        "split": "train",
+        "parameter": 0.00045999999999999996,
+        "path": "flow4.6e-4/circle-2d-drag_150.vtu",
+        "sha256": "2ca6d7a3b336a7ed3f39ef0a7387adef7e519a6007740b2415b1f34cda9eb9a7",
+        "bytes": 294821
+      },
+      {
+        "split": "train",
+        "parameter": 0.00047000000000000004,
+        "path": "flow4.7e-4/circle-2d-drag_150.vtu",
+        "sha256": "93133b90cd5ea53df39e2b14c3f1e3e74618ca4c228df68dd4f8d4311d3c4218",
+        "bytes": 294827
+      },
+      {
+        "split": "train",
+        "parameter": 0.00048,
+        "path": "flow4.8e-4/circle-2d-drag_150.vtu",
+        "sha256": "28fb8d1ce03140cc2ef847c069c8457b046a902d31a691417d0c0381553bc82f",
+        "bytes": 294805
+      },
+      {
+        "split": "train",
+        "parameter": 0.0004900000000000001,
+        "path": "flow4.9e-4/circle-2d-drag_150.vtu",
+        "sha256": "17c1cfd7135403db382d95c4b4d6b452b4304660eff06274b71b22748b283c58",
+        "bytes": 294885
+      },
+      {
+        "split": "train",
+        "parameter": 0.0005,
+        "path": "flow5.0e-4/circle-2d-drag_150.vtu",
+        "sha256": "523702ad93b8c08debaff33de0200bfacb4ac09861fdaf29981f8f18a21bf210",
+        "bytes": 294817
+      },
+      {
+        "split": "train",
+        "parameter": 0.00051,
+        "path": "flow5.1e-4/circle-2d-drag_150.vtu",
+        "sha256": "e133160b039bd1e73f2f59d180a4a6ec887c0ffc1facd80a0f24286566228a26",
+        "bytes": 294880
+      },
+      {
+        "split": "train",
+        "parameter": 0.0005200000000000001,
+        "path": "flow5.2e-4/circle-2d-drag_150.vtu",
+        "sha256": "d092979c490261177dfc10dfef4369c75cca1298dbd653db61c869b97e915d23",
+        "bytes": 294825
+      },
+      {
+        "split": "train",
+        "parameter": 0.00053,
+        "path": "flow5.3e-4/circle-2d-drag_150.vtu",
+        "sha256": "1a07597ced643af4d67301a30e40915644892339fc1b46f11251bdbaac73560d",
+        "bytes": 294876
+      },
+      {
+        "split": "train",
+        "parameter": 0.0005400000000000001,
+        "path": "flow5.4e-4/circle-2d-drag_150.vtu",
+        "sha256": "1928ce5d4c5387d1bdc8b41abad1a17592f6a5e476fdf3ace0c088cf590b58c2",
+        "bytes": 294860
+      },
+      {
+        "split": "train",
+        "parameter": 0.00055,
+        "path": "flow5.5e-4/circle-2d-drag_150.vtu",
+        "sha256": "4372f90dcbcc47033e6ed6b218682a143db2d309e9d508db01db2cb0191bfb80",
+        "bytes": 294819
+      },
+      {
+        "split": "train",
+        "parameter": 0.00056,
+        "path": "flow5.6e-4/circle-2d-drag_150.vtu",
+        "sha256": "e74f2f48d172aaaf45a866ed6ac759353da1eefdfabfe95e179facef70bf6d5d",
+        "bytes": 294847
+      },
+      {
+        "split": "train",
+        "parameter": 0.0005700000000000001,
+        "path": "flow5.7e-4/circle-2d-drag_150.vtu",
+        "sha256": "62e5e6ca9f7b01914314bdedb48ada03ead96cf09e7051eed2e24327b8da5e34",
+        "bytes": 294836
+      },
+      {
+        "split": "train",
+        "parameter": 0.00058,
+        "path": "flow5.8e-4/circle-2d-drag_150.vtu",
+        "sha256": "ff599d54129d84990e038fc01ff3e2155c8e8355184e31b97d9b7e5d34bbf2b1",
+        "bytes": 294797
+      },
+      {
+        "split": "train",
+        "parameter": 0.00059,
+        "path": "flow5.9e-4/circle-2d-drag_150.vtu",
+        "sha256": "f708b9caab0d0bdd99017610a5b4ba2a23a26385b2dc3a802b9cb0e8ebad9565",
+        "bytes": 294892
+      },
+      {
+        "split": "train",
+        "parameter": 0.0006000000000000001,
+        "path": "flow6.0e-4/circle-2d-drag_150.vtu",
+        "sha256": "442a2f8511d7377fd3fcd0ddbf02064e283720de5c4c81f5596f2809b1574b0b",
+        "bytes": 294855
+      },
+      {
+        "split": "train",
+        "parameter": 0.00061,
+        "path": "flow6.1e-4/circle-2d-drag_150.vtu",
+        "sha256": "45ac4fcdd44ca6b7a0f99638723b4c13c863615cc32e06a601df5b2ef3ae5421",
+        "bytes": 294818
+      },
+      {
+        "split": "train",
+        "parameter": 0.00062,
+        "path": "flow6.2e-4/circle-2d-drag_150.vtu",
+        "sha256": "c73031a1f4258264e0abb45ee0abb6b3808f75e7948ad3d860418482ebd0d206",
+        "bytes": 294828
+      },
+      {
+        "split": "train",
+        "parameter": 0.00063,
+        "path": "flow6.3e-4/circle-2d-drag_150.vtu",
+        "sha256": "b8c994e1a038a9172d450e1b6fcd353276620e42d0048d4be21ab0d35da93070",
+        "bytes": 294911
+      },
+      {
+        "split": "train",
+        "parameter": 0.00064,
+        "path": "flow6.4e-4/circle-2d-drag_150.vtu",
+        "sha256": "f2567215c66267d92529973b11a83ffa497ad8622cd2d8a2a2d589fabe4e00c6",
+        "bytes": 294808
+      },
+      {
+        "split": "train",
+        "parameter": 0.0006500000000000001,
+        "path": "flow6.5e-4/circle-2d-drag_150.vtu",
+        "sha256": "6fe4254bb9c06af8bf495c9676a038c9bf17054f8401e979bbf857b117e1b4c1",
+        "bytes": 294865
+      },
+      {
+        "split": "train",
+        "parameter": 0.00066,
+        "path": "flow6.6e-4/circle-2d-drag_150.vtu",
+        "sha256": "058dc2d9a0f415faf4211606b19f30578b05a49fc2662ac5231aa2323b95fcaf",
+        "bytes": 294842
+      },
+      {
+        "split": "train",
+        "parameter": 0.00067,
+        "path": "flow6.7e-4/circle-2d-drag_150.vtu",
+        "sha256": "f2e0994840191c3402829c0ff9541766fa991945fae684f54f7acfcaad61bd99",
+        "bytes": 294884
+      },
+      {
+        "split": "train",
+        "parameter": 0.00068,
+        "path": "flow6.8e-4/circle-2d-drag_150.vtu",
+        "sha256": "0f7a024845160af7991aceeb5ec919030ad8eb75c5f9d56bc9347f99beba9fd4",
+        "bytes": 294874
+      },
+      {
+        "split": "train",
+        "parameter": 0.0006900000000000001,
+        "path": "flow6.9e-4/circle-2d-drag_150.vtu",
+        "sha256": "9cc8224053b69286ab56ff443e006c944f2436ddd18289beea49178fb11d5567",
+        "bytes": 294848
+      },
+      {
+        "split": "train",
+        "parameter": 0.0007,
+        "path": "flow7.0e-4/circle-2d-drag_150.vtu",
+        "sha256": "aa2ff50f6f06a4849de2679bd40ad5518a4f82466007854c6cf833e45b5e3455",
+        "bytes": 294874
+      },
+      {
+        "split": "train",
+        "parameter": 0.00071,
+        "path": "flow7.1e-4/circle-2d-drag_150.vtu",
+        "sha256": "2299c6192085862e29d5667d588a056b07f296ccdbd68e0ece3973531a747927",
+        "bytes": 294854
+      },
+      {
+        "split": "train",
+        "parameter": 0.00072,
+        "path": "flow7.2e-4/circle-2d-drag_150.vtu",
+        "sha256": "084c2e1e1b9a5322981f6327c992f5b4afc2e05a317d049ba7aa300fe7f3b99a",
+        "bytes": 294832
+      },
+      {
+        "split": "train",
+        "parameter": 0.00073,
+        "path": "flow7.3e-4/circle-2d-drag_150.vtu",
+        "sha256": "49a1d3483b8dc7128e26b5f32efd7b0791f2e3a4345fd82bc002d0660a1f54f9",
+        "bytes": 294876
+      },
+      {
+        "split": "train",
+        "parameter": 0.0007400000000000001,
+        "path": "flow7.4e-4/circle-2d-drag_150.vtu",
+        "sha256": "7b780d580e4b91d7d7df5c722326e32d3a12e87767410caf97e2fcab167b136c",
+        "bytes": 294912
+      },
+      {
+        "split": "train",
+        "parameter": 0.00075,
+        "path": "flow7.5e-4/circle-2d-drag_150.vtu",
+        "sha256": "6bbfd6acda1736b7e17189e661d2ef9e5f7564dcb3a34092b988fd400f8376dc",
+        "bytes": 294837
+      },
+      {
+        "split": "train",
+        "parameter": 0.00076,
+        "path": "flow7.6e-4/circle-2d-drag_150.vtu",
+        "sha256": "05a15f82f7968c128b331858eef2bc9ca2e1cd87842468f9d8ca925f0a53e5cb",
+        "bytes": 294874
+      },
+      {
+        "split": "train",
+        "parameter": 0.0007700000000000001,
+        "path": "flow7.7e-4/circle-2d-drag_150.vtu",
+        "sha256": "51aeeced2daab8da5d32a037d4422991e55d984081ef3284ae9eb4b40214eba8",
+        "bytes": 294895
+      },
+      {
+        "split": "train",
+        "parameter": 0.00078,
+        "path": "flow7.8e-4/circle-2d-drag_150.vtu",
+        "sha256": "1f2cfa562a8f71f9afe4d4fe00e743705a27fc37107f45f107273148a1a8db71",
+        "bytes": 294926
+      },
+      {
+        "split": "train",
+        "parameter": 0.0007900000000000001,
+        "path": "flow7.9e-4/circle-2d-drag_150.vtu",
+        "sha256": "ce073501f00d618adbcd4a93cd1d163c4ab354113500fb92dadab0838a5c05c5",
+        "bytes": 294870
+      },
+      {
+        "split": "train",
+        "parameter": 0.0008,
+        "path": "flow8.0e-4/circle-2d-drag_150.vtu",
+        "sha256": "09e43001d1aa7d71d0d0ed855295c2ae8894051954a35a3429c208eec9629363",
+        "bytes": 294864
+      },
+      {
+        "split": "train",
+        "parameter": 0.00081,
+        "path": "flow8.1e-4/circle-2d-drag_150.vtu",
+        "sha256": "3ed5a51a8618a2ade020c065936aa8b4887e37062c588205657f6ded8abc7c65",
+        "bytes": 294830
+      },
+      {
+        "split": "train",
+        "parameter": 0.00082,
+        "path": "flow8.2e-4/circle-2d-drag_150.vtu",
+        "sha256": "b23a8e2d1978aad89064f3eefeec2b67f46b5173322709ed9ddb17e125ac5909",
+        "bytes": 294905
+      },
+      {
+        "split": "train",
+        "parameter": 0.0008300000000000001,
+        "path": "flow8.3e-4/circle-2d-drag_150.vtu",
+        "sha256": "385fefa6be0e362262c0ea68ce2acb68038ab6647671aae64fea7eea12506598",
+        "bytes": 294828
+      },
+      {
+        "split": "train",
+        "parameter": 0.00084,
+        "path": "flow8.4e-4/circle-2d-drag_150.vtu",
+        "sha256": "c1e549761561e30707c33e1581bac6c75910dd81b6d6ef00e6cda5abceae3a3f",
+        "bytes": 294874
+      },
+      {
+        "split": "train",
+        "parameter": 0.0008500000000000001,
+        "path": "flow8.5e-4/circle-2d-drag_150.vtu",
+        "sha256": "e95d72f257e623095c97babc910bebde410b1e55cc834aa7d030d2f058af98c4",
+        "bytes": 294896
+      },
+      {
+        "split": "train",
+        "parameter": 0.00086,
+        "path": "flow8.6e-4/circle-2d-drag_150.vtu",
+        "sha256": "b22b695ba841152dde42041692efea4e24ade34c4dad426bc9e2c65a365f64b2",
+        "bytes": 294890
+      },
+      {
+        "split": "train",
+        "parameter": 0.00087,
+        "path": "flow8.7e-4/circle-2d-drag_150.vtu",
+        "sha256": "7a177b33d2ec97c4ab65ca2c2cd114452e7aea83f3b1ee9bfb027cdc319adede",
+        "bytes": 294888
+      },
+      {
+        "split": "train",
+        "parameter": 0.0008800000000000001,
+        "path": "flow8.8e-4/circle-2d-drag_150.vtu",
+        "sha256": "554643277e0091653d45a6c1adf7265c7ae52f20fc353fa65f33eaa363f85e81",
+        "bytes": 294944
+      },
+      {
+        "split": "train",
+        "parameter": 0.0008900000000000001,
+        "path": "flow8.9e-4/circle-2d-drag_150.vtu",
+        "sha256": "4236de09f5627d43c54f268496e08cd6a2fdaba24865e63f600c98c94ba7848e",
+        "bytes": 294882
+      },
+      {
+        "split": "train",
+        "parameter": 0.0009000000000000001,
+        "path": "flow9.0e-4/circle-2d-drag_150.vtu",
+        "sha256": "a3751363eb2b4c8b942399527e11166225fa6a76ee02f28dcabc09fd942b17eb",
+        "bytes": 294877
+      },
+      {
+        "split": "train",
+        "parameter": 0.00091,
+        "path": "flow9.1e-4/circle-2d-drag_150.vtu",
+        "sha256": "2cf03176c55114eb8b2d32b928d9b59f026b1368c78f2a31631ac19eaf959070",
+        "bytes": 294899
+      },
+      {
+        "split": "test",
+        "parameter": 0.000255,
+        "path": "flow 2.55e-4/circle-2d-drag_150.vtu",
+        "sha256": "43cd78fc5aacf88ce8a3d4fdc6eaf2847b155e68e2c927ac511488a6bd5943ed",
+        "bytes": 294818
+      },
+      {
+        "split": "test",
+        "parameter": 0.000505,
+        "path": "flow 5.05e-4/circle-2d-drag_150.vtu",
+        "sha256": "a75e3f05fa8a064c51f07fe849637df005bc823308f32efe779e42be7eca9820",
+        "bytes": 294808
+      },
+      {
+        "split": "test",
+        "parameter": 0.000755,
+        "path": "flow 7.55e-4/circle-2d-drag_150.vtu",
+        "sha256": "04f15b5795760fa322ae862e2ced58ecc574845e59614b159504d60cf330bc4f",
+        "bytes": 294853
+      },
+      {
+        "split": "test",
+        "parameter": 0.000925,
+        "path": "flow 9.25e-4/circle-2d-drag_150.vtu",
+        "sha256": "6eb7be9964eff787ecbefecfa2e67589c0369fdc83d1d104c9addfd95de4a146",
+        "bytes": 294892
+      },
+      {
+        "split": "test",
+        "parameter": 0.000945,
+        "path": "flow 9.45e-4/circle-2d-drag_150.vtu",
+        "sha256": "a7d9f8cf8e8b58e1c232b6e200cec6e3217cdc71c200ed4c9972238ba6f57012",
+        "bytes": 294824
+      },
+      {
+        "split": "test",
+        "parameter": 0.000965,
+        "path": "flow 9.65e-4/circle-2d-drag_150.vtu",
+        "sha256": "286d6fabb2fef945f0ee9d74abc0c0498de630aecebfd5580c413ef5a1d4ce60",
+        "bytes": 294794
+      },
+      {
+        "split": "test",
+        "parameter": 0.000985,
+        "path": "flow 9.85e-4/circle-2d-drag_150.vtu",
+        "sha256": "4b9d5a7bb0a5f34ae2f23e6c1b1afba6d283a8a5fabe339d4f8f1f589c041cd1",
+        "bytes": 294860
+      },
+      {
+        "split": "test",
+        "parameter": 0.001005,
+        "path": "flow 10.05e-4/circle-2d-drag_150.vtu",
+        "sha256": "81735743bd513ce94b12991366a0bef9584e92e2306af9e82d80fd42cadfc786",
+        "bytes": 294831
+      }
+    ]
+  },
+  "trials": [
+    {
+      "trial_id": "trial-001",
+      "config": {
+        "rank": 4,
+        "alpha": 1e-06,
+        "gamma": 0.1
+      },
+      "validation_relative_l2": 0.11785745834064033,
+      "validation_rmse": 0.12295436877589078,
+      "elapsed_seconds": 0.06956099999661092
+    },
+    {
+      "trial_id": "trial-002",
+      "config": {
+        "rank": 4,
+        "alpha": 0.001,
+        "gamma": 0.1
+      },
+      "validation_relative_l2": 0.12293064927041909,
+      "validation_rmse": 0.12825638753663265,
+      "elapsed_seconds": 0.056106200005160645
+    },
+    {
+      "trial_id": "trial-003",
+      "config": {
+        "rank": 2,
+        "alpha": 0.001,
+        "gamma": 10.0
+      },
+      "validation_relative_l2": 0.07441683265278508,
+      "validation_rmse": 0.07767040592712349,
+      "elapsed_seconds": 0.055243299997528084
+    },
+    {
+      "trial_id": "trial-004",
+      "config": {
+        "rank": 16,
+        "alpha": 1e-06,
+        "gamma": 0.1
+      },
+      "validation_relative_l2": 0.11289491788021623,
+      "validation_rmse": 0.1177572570886179,
+      "elapsed_seconds": 0.06347110000206158
+    },
+    {
+      "trial_id": "trial-005",
+      "config": {
+        "rank": 16,
+        "alpha": 0.001,
+        "gamma": 10.0
+      },
+      "validation_relative_l2": 0.02688080276184758,
+      "validation_rmse": 0.028008564467669472,
+      "elapsed_seconds": 0.05505989999801386
+    },
+    {
+      "trial_id": "trial-006",
+      "config": {
+        "rank": 8,
+        "alpha": 1e-06,
+        "gamma": 1.0
+      },
+      "validation_relative_l2": 0.055584797738568996,
+      "validation_rmse": 0.05796870060033315,
+      "elapsed_seconds": 0.06246340001234785
+    }
+  ],
+  "report_json": "report.json",
+  "report_md": "report.md",
+  "run_status": {
+    "planner": "random_baseline",
+    "model_calls": 0,
+    "completed": true
+  },
+  "export_note": "Source and report paths made relative for sharing; numerical values and original session fingerprint preserved."
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rom-experiment-agent"
+version = "0.1.0"
+description = "Budgeted tool-calling agent for reproducible reduced-order model experiments"
+requires-python = ">=3.10"
+dependencies = ["numpy==2.2.6", "scipy==1.15.3", "scikit-learn==1.6.1", "meshio==5.3.5"]
+
+[project.optional-dependencies]
+local = ["torch==2.7.1", "transformers==4.51.3"]
+
+[project.scripts]
+rom-agent = "rom_agent.runner:main"
+
+[tool.setuptools.packages.find]
+include = ["rom_agent*"]

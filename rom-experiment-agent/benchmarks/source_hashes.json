@@ -1,0 +1,11 @@
+{
+  "rom_agent/__init__.py": "428378e5efc577460ffbcdca621375fa8802f16acbe75dc72f5e6c3a970f2296",
+  "rom_agent/__main__.py": "27a44ea730347f7f069599adbb3ed5ff82c80a733bae75d832d01248f2f2f8b9",
+  "rom_agent/client.py": "4a3572a9d05d8d8401e81c911d9cccf9c3aa9f41f2428a6fd9568b85d1d23c86",
+  "rom_agent/data.py": "1efa5910d92ef0d2812448f64045ac3450926c313a7f87f84f3a40f0872e306a",
+  "rom_agent/experiments.py": "ef15291137a0e63b70fd693883469ce446ab4c5add55994a7d51813db94a71ed",
+  "rom_agent/local_client.py": "9e2cf42a2c90a2481f0dbfdeb5819685395cdd24205a440891c682991287b8c8",
+  "rom_agent/runner.py": "c7ad241c1d2df45a209e68b8bf1040c129fd3344b1a40f3698418296a1572e86",
+  "tests/test_agent.py": "83c14e177389c35e6f59c624f47517584687c1e22d532431cbec86f50ff938d5",
+  "tests/test_local_client.py": "e309191816fbdc3ef75038039d1518960f5938c312c73734b457c1a2bc898280"
+}

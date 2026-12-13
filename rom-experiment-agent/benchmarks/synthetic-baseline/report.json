@@ -1,0 +1,157 @@
+{
+  "method": "POD+RBFKRR",
+  "method_source": "POD projection with parameter standardization and RBF kernel ridge regression",
+  "selected_trial_id": "trial-001",
+  "selected_config": {
+    "rank": 4,
+    "alpha": 1e-06,
+    "gamma": 0.1
+  },
+  "validation_relative_l2": 0.0020038894270725726,
+  "test_relative_l2": 0.002345495605043866,
+  "test_rmse": 0.002506168087697666,
+  "final_fit_samples": 90,
+  "test_samples": 8,
+  "refit_and_test_seconds": 0.006253799991100095,
+  "per_parameter_test": [
+    {
+      "parameter": 0.000255,
+      "relative_l2": 0.002039992053141243,
+      "rmse": 0.0020706372036481376
+    },
+    {
+      "parameter": 0.000505,
+      "relative_l2": 0.0018962803195559375,
+      "rmse": 0.0019731152137540836
+    },
+    {
+      "parameter": 0.000755,
+      "relative_l2": 0.0019461852890336696,
+      "rmse": 0.002065185396096994
+    },
+    {
+      "parameter": 0.000925,
+      "relative_l2": 0.001910727336659056,
+      "rmse": 0.002056889438747268
+    },
+    {
+      "parameter": 0.000945,
+      "relative_l2": 0.0022446783050751296,
+      "rmse": 0.002421648059064809
+    },
+    {
+      "parameter": 0.000965,
+      "relative_l2": 0.002345214140812876,
+      "rmse": 0.0025354221486732983
+    },
+    {
+      "parameter": 0.000985,
+      "relative_l2": 0.0028814895389205537,
+      "rmse": 0.0031235887365426086
+    },
+    {
+      "parameter": 0.001005,
+      "relative_l2": 0.0034993978571524623,
+      "rmse": 0.0038028585050541297
+    }
+  ],
+  "session": {
+    "dataset_sha256": "e0c47b6ea8bb8e76bf3104491dd001793997a8254001b7c64d6f7fc387e8a0a8",
+    "budget": 6,
+    "seed": 42,
+    "split": "sorted_parameters_every_fifth_validation_v1",
+    "method": "POD+RBFKRR",
+    "numpy_version": "2.2.6",
+    "sklearn_version": "1.6.1"
+  },
+  "dataset": {
+    "kind": "synthetic_demo",
+    "name": "Synthetic smooth parameter-to-field demo",
+    "synthetic": true,
+    "schema_version": 1,
+    "seed": 42,
+    "points": 128,
+    "read_schema": {
+      "field_layout": "sample, spatial_node",
+      "time_snapshots_per_parameter": 1,
+      "dtype": "float64",
+      "noise_standard_deviation": 0.002
+    }
+  },
+  "trials": [
+    {
+      "trial_id": "trial-001",
+      "config": {
+        "rank": 4,
+        "alpha": 1e-06,
+        "gamma": 0.1
+      },
+      "validation_relative_l2": 0.0020038894270725726,
+      "validation_rmse": 0.00207790005725918,
+      "elapsed_seconds": 0.010470299996086396
+    },
+    {
+      "trial_id": "trial-002",
+      "config": {
+        "rank": 4,
+        "alpha": 0.001,
+        "gamma": 0.1
+      },
+      "validation_relative_l2": 0.0024186560088347332,
+      "validation_rmse": 0.002511179438176246,
+      "elapsed_seconds": 0.004038700004457496
+    },
+    {
+      "trial_id": "trial-003",
+      "config": {
+        "rank": 2,
+        "alpha": 0.001,
+        "gamma": 10.0
+      },
+      "validation_relative_l2": 0.00729218008327898,
+      "validation_rmse": 0.007577759329957108,
+      "elapsed_seconds": 0.003941499991924502
+    },
+    {
+      "trial_id": "trial-004",
+      "config": {
+        "rank": 16,
+        "alpha": 1e-06,
+        "gamma": 0.1
+      },
+      "validation_relative_l2": 0.002009976505633718,
+      "validation_rmse": 0.0020844759940741517,
+      "elapsed_seconds": 0.004545900010270998
+    },
+    {
+      "trial_id": "trial-005",
+      "config": {
+        "rank": 16,
+        "alpha": 0.001,
+        "gamma": 10.0
+      },
+      "validation_relative_l2": 0.002176885170060547,
+      "validation_rmse": 0.0022608493661582093,
+      "elapsed_seconds": 0.003973099999711849
+    },
+    {
+      "trial_id": "trial-006",
+      "config": {
+        "rank": 8,
+        "alpha": 1e-06,
+        "gamma": 1.0
+      },
+      "validation_relative_l2": 0.0020305787804397713,
+      "validation_rmse": 0.002106677821537783,
+      "elapsed_seconds": 0.004057699989061803
+    }
+  ],
+  "report_json": "report.json",
+  "report_md": "report.md",
+  "run_status": {
+    "planner": "random_baseline",
+    "model_calls": 0,
+    "completed": true
+  },
+  "export_note": "Source and report paths made relative for sharing; numerical values and original session fingerprint preserved."
+}
